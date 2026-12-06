@@ -1,0 +1,8 @@
+{
+  "name": "keretak-belanggor-website",
+  "version": "1.0.1",
+  "description": "Website profil destinasi wisata Keretak Belanggor, Belitung Timur (situs statis).",
+  "private": true,
+  "scripts": { "start": "node scripts/serve.js" },
+  "engines": { "node": ">=16" }
+}
